@@ -25,6 +25,7 @@ l'historique Git montre qui a fait quoi.
 | [installation-debian13](https://github.com/pro-IT-SIO/installation-debian13) | Installer et configurer Debian 13 dans la VM (LVM, GNOME, GRUB), 26 étapes | Debian · LVM · GRUB | ✅ Terminé |
 | [installation-proxmox](https://github.com/pro-IT-SIO/installation-proxmox) | Installer Proxmox VE dans une VM, IP fixe et interface web, 22 étapes | Proxmox VE · KVM | ✅ Terminé |
 | [pile-lamp-glpi](https://github.com/pro-IT-SIO/pile-lamp-glpi) | Monter une pile LAMP puis GLPI 11 : tickets, parc et agent d'inventaire | Apache · MariaDB · PHP · GLPI | ✅ Terminé |
+| [serveur-dhcp-technitium](https://github.com/pro-IT-SIO/serveur-dhcp-technitium) | Remplacer le DHCP d'un réseau d'entreprise par Technitium sur Linux (données anonymisées) | Linux · Technitium · SSH | ✅ Terminé |
 | [modele-projet](https://github.com/pro-IT-SIO/modele-projet) | Modèle de départ pour chaque nouveau projet | Markdown | 🧩 Modèle |
 
 ## 🧑‍💻 L'équipe
