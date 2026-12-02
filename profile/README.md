@@ -4,7 +4,7 @@
 
 # pro-IT-SIO
 
-**Mini-projets réalisés entre étudiants du BTS SIO**
+**Mini-projets réalisés entre étudiants du BTS SIO**<br>
 Réseau · Systèmes · Développement web · Jeux
 
 </div>
@@ -21,12 +21,19 @@ l'historique Git montre qui a fait quoi.
 
 | Projet | Description | Technos | Statut |
 |---|---|---|---|
-| [modele-projet](https://github.com/pro-IT-SIO/modele-projet) | Modèle de départ pour chaque nouveau projet | Markdown | ✅ Prêt |
-| *À venir* | | | 🚧 |
+| [vm-debian13](https://github.com/pro-IT-SIO/vm-debian13) | Créer une VM Debian 13 avec VMware Workstation, pas-à-pas en 13 étapes | VMware · Debian | ✅ Terminé |
+| [installation-proxmox](https://github.com/pro-IT-SIO/installation-proxmox) | Installation et configuration d'un hyperviseur Proxmox VE | Proxmox VE | 🚧 En cours |
+| [pile-lamp-glpi](https://github.com/pro-IT-SIO/pile-lamp-glpi) | Déploiement d'une pile LAMP et de GLPI | Linux · Apache · MariaDB · PHP · GLPI | 🚧 En cours |
+| [modele-projet](https://github.com/pro-IT-SIO/modele-projet) | Modèle de départ pour chaque nouveau projet | Markdown | 🧩 Modèle |
 
 ## 🧑‍💻 L'équipe
 
-Voir la liste des [membres](https://github.com/orgs/pro-IT-SIO/people).
+| Membre | GitHub |
+|---|---|
+| Anis Marzouk | [@Anismk077](https://github.com/Anismk077) |
+| Lugane Luciathe | [@Lugane14](https://github.com/Lugane14) |
+
+Liste à jour : [membres](https://github.com/orgs/pro-IT-SIO/people).
 
 ## 🤝 Comment on travaille
 
