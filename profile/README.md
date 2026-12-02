@@ -24,7 +24,7 @@ l'historique Git montre qui a fait quoi.
 | [vm-debian13](https://github.com/pro-IT-SIO/vm-debian13) | Créer une VM Debian 13 avec VMware Workstation, pas-à-pas en 13 étapes | VMware · Debian | ✅ Terminé |
 | [installation-debian13](https://github.com/pro-IT-SIO/installation-debian13) | Installer et configurer Debian 13 dans la VM (LVM, GNOME, GRUB), 26 étapes | Debian · LVM · GRUB | ✅ Terminé |
 | [installation-proxmox](https://github.com/pro-IT-SIO/installation-proxmox) | Installer Proxmox VE dans une VM, IP fixe et interface web, 22 étapes | Proxmox VE · KVM | ✅ Terminé |
-| [pile-lamp-glpi](https://github.com/pro-IT-SIO/pile-lamp-glpi) | Déploiement d'une pile LAMP et de GLPI | Linux · Apache · MariaDB · PHP · GLPI | 🚧 En cours |
+| [pile-lamp-glpi](https://github.com/pro-IT-SIO/pile-lamp-glpi) | Monter une pile LAMP puis GLPI 11 : tickets, parc et agent d'inventaire | Apache · MariaDB · PHP · GLPI | ✅ Terminé |
 | [modele-projet](https://github.com/pro-IT-SIO/modele-projet) | Modèle de départ pour chaque nouveau projet | Markdown | 🧩 Modèle |
 
 ## 🧑‍💻 L'équipe
